@@ -24,9 +24,9 @@
     <img width="100%" src="./assets/qgc-light.svg" alt="flightcontrol-qgc · 无人机地面站，Fork 自 mavlink/qgroundcontrol。">
   </picture></a>
   <a href="https://github.com/waitter-01?tab=overview#js-contribution-activity"><picture>
-    <source media="(max-width: 670px)" srcset="https://raw.githubusercontent.com/waitter-01/waitter-01/2d9a18b309079cdff17e094e6c2954771206af6a/assets/flight-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/waitter-01/waitter-01/2d9a18b309079cdff17e094e6c2954771206af6a/assets/flight-dark.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/waitter-01/waitter-01/2d9a18b309079cdff17e094e6c2954771206af6a/assets/flight-light.svg" alt="waitter-01 在 GitHub 上最近 26 周的贡献记录，每个点代表一周。">
+    <source media="(max-width: 670px)" srcset="https://raw.githubusercontent.com/waitter-01/waitter-01/8fcb03470a8acecb7acbec5de5445276cd9faa2a/assets/flight-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/waitter-01/waitter-01/8fcb03470a8acecb7acbec5de5445276cd9faa2a/assets/flight-dark.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/waitter-01/waitter-01/8fcb03470a8acecb7acbec5de5445276cd9faa2a/assets/flight-light.svg" alt="waitter-01 在 GitHub 上最近 26 周的贡献记录，每个点代表一周。">
   </picture></a>
 </p>
 
