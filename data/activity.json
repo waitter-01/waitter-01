@@ -1,6 +1,6 @@
 {
   "user": "waitter-01",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "source": "https://github.com/users/waitter-01/contributions",
   "weeks": [
     {
@@ -105,7 +105,7 @@
     },
     {
       "start": "2026-12-20",
-      "count": 2
+      "count": 15
     }
   ]
 }
